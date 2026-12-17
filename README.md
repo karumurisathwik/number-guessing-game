@@ -1,0 +1,1 @@
+its a very basic number guessing game with random module , like it chooses a number between 1 to 10 or else we can change the number range , and then the output will ask us to guess the number and chech whether the guessed number matches with the number we guessed and the loop breaks printing a message
